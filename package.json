@@ -1,0 +1,51 @@
+{
+  "name": "opencode-plugin-notes-tasks",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Notes, ideas and tasks side panel with Markdown mirror and token usage for OpenCode Desktop",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MonsieurCafe/opencode-plugin-notes-tasks.git"
+  },
+  "homepage": "https://github.com/MonsieurCafe/opencode-plugin-notes-tasks#readme",
+  "bugs": {
+    "url": "https://github.com/MonsieurCafe/opencode-plugin-notes-tasks/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "notes",
+    "tasks",
+    "ideas",
+    "project-notes",
+    "token-usage"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p gui/tsconfig.json",
+    "test": "tsx --test test/store.test.ts test/i18n.test.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.4"
+  },
+  "peerDependencies": {
+    "effect": "^4.0.0"
+  },
+  "devDependencies": {
+    "@opencode/client": "2.6.4",
+    "@types/node": "^22.10.0",
+    "effect": "^4.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.0"
+  }
+}

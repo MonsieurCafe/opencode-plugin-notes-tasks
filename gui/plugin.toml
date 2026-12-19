@@ -1,0 +1,15 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "agency-notes"
+name = "Notes & Tasks"
+version = "0.2.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Ideas and tasks side panel with Markdown mirror and token usage"
+authors = ["MonsieurCafe"]
+homepage = "https://github.com/MonsieurCafe/opencode-plugin-notes-tasks"
+license = "MIT"
+capabilities = ["server-rpc"]
+
+[[stores]]
+name = "prefs"
+scope = "global"
